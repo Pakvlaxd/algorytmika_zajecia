@@ -1,0 +1,7 @@
+model,test_accuracy
+plain_2,91.01
+residual_2,88.24
+plain_4,90.95
+residual_4,91.18
+plain_6,88.77
+residual_6,91.25

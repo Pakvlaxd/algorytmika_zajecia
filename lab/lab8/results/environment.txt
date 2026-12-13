@@ -1,0 +1,7 @@
+PyTorch: 2.14.1+cu130
+Device: cuda
+GPU: Tesla T4
+Seed: 42
+Epochs: 6
+Batch: 128
+LR: 0.001

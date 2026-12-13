@@ -1,0 +1,8 @@
+model,parameters,blocks,layout,input
+plain_2,172218,6,"(2, 2, 2)",1x28x28
+residual_2,174970,6,"(2, 2, 2)",1x28x28
+plain_4,366650,12,"(4, 4, 4)",1x28x28
+residual_4,369402,12,"(4, 4, 4)",1x28x28
+plain_6,561082,18,"(6, 6, 6)",1x28x28
+residual_6,563834,18,"(6, 6, 6)",1x28x28
+torchvision ResNet-18,11689512,8,"(2,2,2,2)",3x224x224
