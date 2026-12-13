@@ -1,9 +1,10 @@
 # Sprawozdanie – Laboratorium 8
 
 **Temat:** ResNet – blok rezydualny i głębokie sieci  
-**Autor:** …  
-**Grupa:** …  
-**Data:** …
+**Autor:** Michał Pakuła
+**Grupa:** GL0.3  
+**Data:** 08.12.2026
+**Wykorzystanie AI:** ChatGPT wykorzystano do przygotowania kodu notebooka oraz opracowania analizy i sprawozdania na podstawie wyników treningu uruchomionego przez autora w Google Colab.
 
 ## 1. Cel ćwiczenia
 
@@ -92,4 +93,3 @@ ResNet-18 stanowi punkt odniesienia wyłącznie pod względem architektury; nie 
 4. Większa norma gradientu pierwszej warstwy nie zawsze oznacza lepszą klasyfikację. Wyniki gradientów należy interpretować razem z krzywymi uczenia.
 5. W kolejnych eksperymentach warto zwiększyć liczbę epok, powtórzyć trening dla kilku seedów i zbadać gradienty na różnych głębokościach sieci.
 
-**Wykorzystanie AI:** ChatGPT wykorzystano do przygotowania kodu notebooka oraz opracowania analizy i sprawozdania na podstawie wyników treningu uruchomionego przez autora w Google Colab.
