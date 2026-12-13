@@ -1,0 +1,91 @@
+model,plik,klasa,rank,top1,top5,confidence
+AlexNet,zdjecie_01.webp,minivan,1,minivan,minivan | minibus | recreational vehicle | moving van | pickup,0.428261399269104
+AlexNet,zdjecie_02.webp,Samoyed,1,Samoyed,Samoyed | Great Pyrenees | kuvasz | Pomeranian | white wolf,0.9787923693656921
+AlexNet,zdjecie_03.webp,wolf spider,5,long-horned beetle,long-horned beetle | tiger beetle | ground beetle | barn spider | wolf spider,0.7521234154701233
+AlexNet,zdjecie_04.webp,monastery,1,monastery,monastery | triumphal arch | palace | castle | cliff dwelling,0.48643141984939575
+AlexNet,zdjecie_05.webp,pizza,1,pizza,pizza | French loaf | bagel | burrito | mashed potato,0.9715938568115234
+AlexNet,zdjecie_06.webp,Model T,1,Model T,Model T | pickup | jeep | limousine | car wheel,0.8538224101066589
+AlexNet,zdjecie_07.webp,redshank,1,redshank,redshank | dowitcher | red-breasted merganser | red-backed sandpiper | ruddy turnstone,0.9999759197235107
+AlexNet,zdjecie_08.webp,admiral,2,lycaenid,lycaenid | admiral | ringlet | lacewing | quail,0.5090871453285217
+AlexNet,zdjecie_09.webp,castle,1,castle,castle | palace | monastery | mosque | bell cote,0.7799152731895447
+AlexNet,zdjecie_10.webp,bullet train,91,passenger car,passenger car | electric locomotive | container ship | steam locomotive | trailer truck,0.5224509239196777
+AlexNet,zdjecie_11.webp,golden retriever,8,borzoi,borzoi | kuvasz | Saluki | ice bear | Great Pyrenees,0.5368939638137817
+AlexNet,zdjecie_12.webp,snail,3,ant,ant | slug | snail | long-horned beetle | rhinoceros beetle,0.19931866228580475
+AlexNet,zdjecie_13.webp,seashore,1,seashore,seashore | sandbar | lakeside | wreck | breakwater,0.8629060387611389
+AlexNet,zdjecie_14.webp,valley,1,valley,valley | suspension bridge | dam | lakeside | cliff,0.5901873707771301
+AlexNet,zdjecie_15.webp,liner,2,paddlewheel,paddlewheel | liner | dock | fireboat | palace,0.9619108438491821
+VGG-16,zdjecie_01.webp,minivan,1,minivan,minivan | minibus | moving van | beach wagon | pickup,0.8110702633857727
+VGG-16,zdjecie_02.webp,Samoyed,1,Samoyed,Samoyed | Eskimo dog | chow | Great Pyrenees | white wolf,0.9993057250976562
+VGG-16,zdjecie_03.webp,wolf spider,1,wolf spider,wolf spider | barn spider | tarantula | garden spider | black and gold garden spider,0.8481854796409607
+VGG-16,zdjecie_04.webp,monastery,1,monastery,monastery | palace | cliff | vault | cliff dwelling,0.8522399663925171
+VGG-16,zdjecie_05.webp,pizza,1,pizza,pizza | zucchini | plate | bagel | French loaf,0.9997206330299377
+VGG-16,zdjecie_06.webp,Model T,1,Model T,Model T | pickup | tow truck | car wheel | half track,0.9724252820014954
+VGG-16,zdjecie_07.webp,redshank,1,redshank,redshank | dowitcher | red-breasted merganser | ruddy turnstone | oystercatcher,0.9997805953025818
+VGG-16,zdjecie_08.webp,admiral,5,lycaenid,lycaenid | lacewing | partridge | quail | admiral,0.39318808913230896
+VGG-16,zdjecie_09.webp,castle,1,castle,castle | monastery | palace | dome | mosque,0.9433138370513916
+VGG-16,zdjecie_10.webp,bullet train,11,passenger car,passenger car | electric locomotive | steam locomotive | freight car | viaduct,0.5968332886695862
+VGG-16,zdjecie_11.webp,golden retriever,1,golden retriever,golden retriever | Great Pyrenees | kuvasz | Labrador retriever | collie,0.3478272259235382
+VGG-16,zdjecie_12.webp,snail,1,snail,snail | slug | weevil | leaf beetle | rhinoceros beetle,0.5873795747756958
+VGG-16,zdjecie_13.webp,seashore,1,seashore,seashore | sandbar | snorkel | lakeside | sea snake,0.60129714012146
+VGG-16,zdjecie_14.webp,valley,1,valley,valley | cliff | dam | promontory | lakeside,0.873318076133728
+VGG-16,zdjecie_15.webp,liner,2,paddlewheel,paddlewheel | liner | dock | fireboat | lifeboat,0.9492236971855164
+ResNet-18,zdjecie_01.webp,minivan,1,minivan,minivan | minibus | moving van | police van | garbage truck,0.8347209095954895
+ResNet-18,zdjecie_02.webp,Samoyed,1,Samoyed,Samoyed | chow | white wolf | malamute | Eskimo dog,0.9871390461921692
+ResNet-18,zdjecie_03.webp,wolf spider,1,wolf spider,wolf spider | barn spider | long-horned beetle | tarantula | garden spider,0.8545955419540405
+ResNet-18,zdjecie_04.webp,monastery,1,monastery,monastery | cliff dwelling | dome | palace | stupa,0.8999377489089966
+ResNet-18,zdjecie_05.webp,pizza,1,pizza,pizza | trifle | meat loaf | potpie | frying pan,0.9985705614089966
+ResNet-18,zdjecie_06.webp,Model T,1,Model T,Model T | pickup | half track | car wheel | tow truck,0.9929994344711304
+ResNet-18,zdjecie_07.webp,redshank,1,redshank,redshank | dowitcher | oystercatcher | red-breasted merganser | ruddy turnstone,0.9915055632591248
+ResNet-18,zdjecie_08.webp,admiral,5,lycaenid,lycaenid | prairie chicken | ringlet | partridge | admiral,0.19967064261436462
+ResNet-18,zdjecie_09.webp,castle,1,castle,castle | palace | monastery | mosque | stupa,0.8133656978607178
+ResNet-18,zdjecie_10.webp,bullet train,18,passenger car,passenger car | electric locomotive | steam locomotive | freight car | viaduct,0.5341790914535522
+ResNet-18,zdjecie_11.webp,golden retriever,2,Great Pyrenees,Great Pyrenees | golden retriever | kuvasz | clumber | Labrador retriever,0.7531759142875671
+ResNet-18,zdjecie_12.webp,snail,1,snail,snail | slug | weevil | rhinoceros beetle | fiddler crab,0.8958686590194702
+ResNet-18,zdjecie_13.webp,seashore,1,seashore,seashore | sandbar | wreck | sunscreen | sea urchin,0.7695927023887634
+ResNet-18,zdjecie_14.webp,valley,1,valley,valley | suspension bridge | cliff | dam | alp,0.9137674570083618
+ResNet-18,zdjecie_15.webp,liner,2,paddlewheel,paddlewheel | liner | fireboat | dock | catamaran,0.8777071237564087
+ResNet-50,zdjecie_01.webp,minivan,1,minivan,minivan | moving van | minibus | limousine | pickup,0.1321541965007782
+ResNet-50,zdjecie_02.webp,Samoyed,1,Samoyed,Samoyed | keeshond | Eskimo dog | basenji | Tibetan terrier,0.43424752354621887
+ResNet-50,zdjecie_03.webp,wolf spider,1,wolf spider,wolf spider | barn spider | tarantula | garden spider | black and gold garden spider,0.27758079767227173
+ResNet-50,zdjecie_04.webp,monastery,2,cliff,cliff | monastery | cliff dwelling | triumphal arch | palace,0.22688999772071838
+ResNet-50,zdjecie_05.webp,pizza,1,pizza,pizza | potpie | broccoli | soup bowl | bagel,0.5237895250320435
+ResNet-50,zdjecie_06.webp,Model T,1,Model T,Model T | pickup | tow truck | car wheel | half track,0.32808175683021545
+ResNet-50,zdjecie_07.webp,redshank,1,redshank,redshank | dowitcher | red-backed sandpiper | ruddy turnstone | mousetrap,0.529892086982727
+ResNet-50,zdjecie_08.webp,admiral,5,lacewing,lacewing | lycaenid | ringlet | sulphur butterfly | admiral,0.15523888170719147
+ResNet-50,zdjecie_09.webp,castle,1,castle,castle | palace | monastery | bell cote | rapeseed,0.4166567027568817
+ResNet-50,zdjecie_10.webp,bullet train,357,passenger car,passenger car | electric locomotive | steam locomotive | freight car | viaduct,0.3145098388195038
+ResNet-50,zdjecie_11.webp,golden retriever,1,golden retriever,golden retriever | kuvasz | Labrador retriever | Great Pyrenees | flat-coated retriever,0.34815627336502075
+ResNet-50,zdjecie_12.webp,snail,1,snail,snail | slug | conch | weevil | broom,0.3767082095146179
+ResNet-50,zdjecie_13.webp,seashore,1,seashore,seashore | sandbar | lakeside | promontory | wreck,0.4420020282268524
+ResNet-50,zdjecie_14.webp,valley,1,valley,valley | dam | lakeside | cliff | suspension bridge,0.4917694926261902
+ResNet-50,zdjecie_15.webp,liner,1,liner,liner | paddlewheel | dock | fireboat | catamaran,0.3901134431362152
+MobileNetV3-small,zdjecie_01.webp,minivan,1,minivan,minivan | moving van | minibus | limousine | recreational vehicle,0.35202205181121826
+MobileNetV3-small,zdjecie_02.webp,Samoyed,1,Samoyed,Samoyed | kuvasz | Great Pyrenees | chow | white wolf,0.9706317186355591
+MobileNetV3-small,zdjecie_03.webp,wolf spider,2,long-horned beetle,long-horned beetle | wolf spider | harvestman | barn spider | walking stick,0.7242812514305115
+MobileNetV3-small,zdjecie_04.webp,monastery,1,monastery,monastery | palace | cliff dwelling | vault | cliff,0.4922332763671875
+MobileNetV3-small,zdjecie_05.webp,pizza,1,pizza,pizza | soup bowl | fig | hot pot | consomme,0.9919347763061523
+MobileNetV3-small,zdjecie_06.webp,Model T,1,Model T,Model T | pickup | jeep | convertible | golfcart,0.9637877345085144
+MobileNetV3-small,zdjecie_07.webp,redshank,1,redshank,redshank | dowitcher | water ouzel | ruddy turnstone | oystercatcher,0.9999128580093384
+MobileNetV3-small,zdjecie_08.webp,admiral,11,conch,conch | hen | cicada | corn | dowitcher,0.2571718990802765
+MobileNetV3-small,zdjecie_09.webp,castle,1,castle,castle | palace | monastery | bell cote | picket fence,0.9756429195404053
+MobileNetV3-small,zdjecie_10.webp,bullet train,308,worm fence,worm fence | passenger car | container ship | electric locomotive | lumbermill,0.7202922105789185
+MobileNetV3-small,zdjecie_11.webp,golden retriever,2,kuvasz,kuvasz | golden retriever | Great Pyrenees | Labrador retriever | borzoi,0.8146505951881409
+MobileNetV3-small,zdjecie_12.webp,snail,1,snail,snail | slug | ground beetle | rhinoceros beetle | fiddler crab,0.9032618403434753
+MobileNetV3-small,zdjecie_13.webp,seashore,1,seashore,seashore | sandbar | lakeside | wreck | sea snake,0.7668716311454773
+MobileNetV3-small,zdjecie_14.webp,valley,1,valley,valley | suspension bridge | dam | cliff | lakeside,0.7681268453598022
+MobileNetV3-small,zdjecie_15.webp,liner,3,paddlewheel,paddlewheel | fireboat | liner | dock | amphibian,0.6718544363975525
+EfficientNet-B0,zdjecie_01.webp,minivan,1,minivan,minivan | minibus | moving van | recreational vehicle | police van,0.5382422208786011
+EfficientNet-B0,zdjecie_02.webp,Samoyed,1,Samoyed,Samoyed | Eskimo dog | white wolf | chow | kuvasz,0.9475329518318176
+EfficientNet-B0,zdjecie_03.webp,wolf spider,1,wolf spider,wolf spider | barn spider | long-horned beetle | tarantula | black widow,0.38295504450798035
+EfficientNet-B0,zdjecie_04.webp,monastery,1,monastery,monastery | cliff | palace | cliff dwelling | vault,0.6830399632453918
+EfficientNet-B0,zdjecie_05.webp,pizza,1,pizza,pizza | bagel | trifle | strawberry | meat loaf,0.938966691493988
+EfficientNet-B0,zdjecie_06.webp,Model T,1,Model T,Model T | pickup | half track | tow truck | car wheel,0.7320016026496887
+EfficientNet-B0,zdjecie_07.webp,redshank,1,redshank,redshank | dowitcher | red-breasted merganser | ruddy turnstone | water ouzel,0.9346023201942444
+EfficientNet-B0,zdjecie_08.webp,admiral,4,lacewing,lacewing | sulphur butterfly | lycaenid | admiral | ringlet,0.07258609682321548
+EfficientNet-B0,zdjecie_09.webp,castle,1,castle,castle | palace | monastery | prison | bell cote,0.7509472966194153
+EfficientNet-B0,zdjecie_10.webp,bullet train,8,passenger car,passenger car | electric locomotive | steam locomotive | freight car | streetcar,0.7061242461204529
+EfficientNet-B0,zdjecie_11.webp,golden retriever,2,kuvasz,kuvasz | golden retriever | Great Pyrenees | Tibetan mastiff | Labrador retriever,0.5213814973831177
+EfficientNet-B0,zdjecie_12.webp,snail,1,snail,snail | slug | weevil | rhinoceros beetle | conch,0.7538963556289673
+EfficientNet-B0,zdjecie_13.webp,seashore,1,seashore,seashore | sandbar | wreck | promontory | lakeside,0.5517511963844299
+EfficientNet-B0,zdjecie_14.webp,valley,1,valley,valley | dam | cliff | lakeside | promontory,0.6073729991912842
+EfficientNet-B0,zdjecie_15.webp,liner,2,paddlewheel,paddlewheel | liner | dock | fireboat | speedboat,0.4105892777442932
