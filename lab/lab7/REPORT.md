@@ -1,8 +1,8 @@
 # Sprawozdanie – Laboratorium 7
 **Temat:** Gotowe architektury CNN – przegląd i porównanie  
-**Autor:** …  
-**Grupa:** …  
-**Data:** …
+**Autor:** Michał Pakuła
+**Grupa:** GL0.3
+**Data:** 01.12.2026
 
 ## 1. Cel ćwiczenia
 Celem było porównanie sześciu pretrenowanych sieci CNN pod względem dokładności klasyfikacji, liczby parametrów i szybkości inferencji na własnym zestawie 15 zdjęć.
