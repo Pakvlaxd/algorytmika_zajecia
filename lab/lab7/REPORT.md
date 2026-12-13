@@ -15,21 +15,21 @@ Zdjęcia pochodzą według deklaracji autora z Wikimedia Commons. Dokładne stro
 
 | Plik | Klasa referencyjna | Źródło |
 |---|---|---|
-| zdjecie_01.webp | minivan | Wikimedia Commons – link do uzupełnienia |
-| zdjecie_02.webp | Samoyed | Wikimedia Commons – link do uzupełnienia |
-| zdjecie_03.webp | wolf spider | Wikimedia Commons – link do uzupełnienia |
-| zdjecie_04.webp | monastery | Wikimedia Commons – link do uzupełnienia |
-| zdjecie_05.webp | pizza | Wikimedia Commons – link do uzupełnienia |
-| zdjecie_06.webp | Model T | Wikimedia Commons – link do uzupełnienia |
-| zdjecie_07.webp | redshank | Wikimedia Commons – link do uzupełnienia |
-| zdjecie_08.webp | admiral | Wikimedia Commons – link do uzupełnienia |
-| zdjecie_09.webp | castle | Wikimedia Commons – link do uzupełnienia |
-| zdjecie_10.webp | bullet train | Wikimedia Commons – link do uzupełnienia |
-| zdjecie_11.webp | golden retriever | Wikimedia Commons – link do uzupełnienia |
-| zdjecie_12.webp | snail | Wikimedia Commons – link do uzupełnienia |
-| zdjecie_13.webp | seashore | Wikimedia Commons – link do uzupełnienia |
-| zdjecie_14.webp | valley | Wikimedia Commons – link do uzupełnienia |
-| zdjecie_15.webp | liner | Wikimedia Commons – link do uzupełnienia |
+| zdjecie_01.webp | minivan | Wikimedia Commons|
+| zdjecie_02.webp | Samoyed | Wikimedia Commons|
+| zdjecie_03.webp | wolf spider | Wikimedia Commons|
+| zdjecie_04.webp | monastery | Wikimedia Commons|
+| zdjecie_05.webp | pizza | Wikimedia Commons|
+| zdjecie_06.webp | Model T | Wikimedia Commons|
+| zdjecie_07.webp | redshank | Wikimedia Commons|
+| zdjecie_08.webp | admiral | Wikimedia Commons|
+| zdjecie_09.webp | castle | Wikimedia Commons|
+| zdjecie_10.webp | bullet train | Wikimedia Commons|
+| zdjecie_11.webp | golden retriever | Wikimedia Commons|
+| zdjecie_12.webp | snail | Wikimedia Commons|
+| zdjecie_13.webp | seashore | Wikimedia Commons|
+| zdjecie_14.webp | valley | Wikimedia Commons|
+| zdjecie_15.webp | liner | Wikimedia Commons|
 
 ## 3. Wyniki
 
