@@ -3,6 +3,7 @@
 **Autor:** Michał Pakuła
 **Grupa:** GL0.3
 **Data:** 01.12.2026
+**Wykorzystanie AI:** ChatGPT wykorzystano do przygotowania kodu, opracowania analizy wyników i redakcji sprawozdania. Benchmark uruchomiono w Google Colab, a wartości w raporcie pochodzą z zapisanych wyników eksperymentu.
 
 ## 1. Cel ćwiczenia
 Celem było porównanie sześciu pretrenowanych sieci CNN pod względem dokładności klasyfikacji, liczby parametrów i szybkości inferencji na własnym zestawie 15 zdjęć.
@@ -121,4 +122,3 @@ Zbiór jest mały: pojedyncze zdjęcie zmienia Top-1 o 6,67 p.p. Niektóre klasy
 4. Top-5 zwiększa skuteczność względem Top-1 we wszystkich modelach. Najtrudniejsze były zdjęcia motyla i pociągu.
 5. Większe paczki poprawiają przepustowość GPU, ale nie oznaczają automatycznie mniejszego opóźnienia pojedynczego żądania.
 
-**Wykorzystanie AI:** Claude i ChatGPT wykorzystano do przygotowania kodu, opracowania analizy wyników i redakcji sprawozdania. Benchmark uruchomiono w Google Colab, a wartości w raporcie pochodzą z zapisanych wyników eksperymentu.
