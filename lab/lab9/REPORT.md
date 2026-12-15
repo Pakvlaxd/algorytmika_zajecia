@@ -1,8 +1,9 @@
 # Laboratorium 9 – Klasyfikacja klatek własnego nagrania gotowymi modelami
 
-**Autor:** …  
-**Grupa:** …  
-**Data:** …
+**Autor:** Michał Pakuła
+**Grupa:** GL0.3
+**Data:** 08.12.2026
+**Wykorzystanie AI:** ChatGPT wykorzystano do przygotowania notebooka i opracowania sprawozdania na podstawie zapisanych wyników eksperymentu.
 
 ## 1. Cel ćwiczenia
 
@@ -56,4 +57,3 @@ Oba potoki przekroczyły nominalne 23,67 FPS, dlatego najmniejsze sprawdzone N w
 
 W tym eksperymencie MobileNetV3-Large jest korzystniejszym wyborem do przetwarzania wideo ze względu na większą przepustowość przy identycznej trafności w pojedynczych ujęciach. ResNet-50 również osiągnął tempo nagrania. Wynik 100% dotyczy wyłącznie 190 klatek z jednoznaczną referencją, a nie całego filmu ani ogólnej skuteczności modeli. Ograniczenia obejmują jeden film, dwa przedmioty, pojedynczy pomiar czasu na model oraz przybliżoną oś czasu przy potencjalnie zmiennym FPS. Pomiar offline nie gwarantuje identycznej wydajności na żywo.
 
-**Wykorzystanie AI:** ChatGPT wykorzystano do przygotowania notebooka i opracowania sprawozdania na podstawie zapisanych wyników eksperymentu.
