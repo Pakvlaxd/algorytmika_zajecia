@@ -1,0 +1,2 @@
+width,height,fps,metadata_frames,decoded_frames,duration,device
+1280,720,23.665678993342826,410,410,17.324666666666666,cuda

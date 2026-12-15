@@ -1,0 +1,6 @@
+start,end,reference,type
+0,5.0,computer keyboard,single
+5,7.0,przejście,transition
+7,10.0,mouse,single
+10,12.0,przejście,transition
+12,17.324666666666666,computer keyboard + mouse,multiple

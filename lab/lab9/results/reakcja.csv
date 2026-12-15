@@ -1,0 +1,3 @@
+model,N,reference,first_hit_s,baseline_s,difference_ms
+ResNet50,1,mouse,7.014377235772358,7.014377235772358,0.0
+MobileNetV3,1,mouse,7.014377235772358,7.014377235772358,0.0

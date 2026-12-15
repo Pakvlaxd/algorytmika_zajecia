@@ -1,0 +1,5 @@
+model,start,end,reference,frames,hits,percent
+ResNet50,0,5.0,computer keyboard,119,119,100.0
+ResNet50,7,10.0,mouse,71,71,100.0
+MobileNetV3,0,5.0,computer keyboard,119,119,100.0
+MobileNetV3,7,10.0,mouse,71,71,100.0
